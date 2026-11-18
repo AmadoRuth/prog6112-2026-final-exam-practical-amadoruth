@@ -16,6 +16,7 @@ public class SalesReport {
        Scanner myK = new Scanner(System.in);
        
         PrintProduct sale = new PrintProduct(1, 2, "");
+        Product products = new Product();
        
         
        System.out.println("Enter number of sales for month 1 for Cozy Nights Monarch mattress: ");
@@ -53,6 +54,10 @@ public class SalesReport {
        System.out.println("Enter number of sales for month 3 for Sealy Phuket mattress: ");
        sale.productSales = myK.nextInt();
        myK.nextLine();
+       
+       products.GetTotalProductSold();
+       products.GetAverageProductSold();
+       products.GetMostPopularProduct();
        
        //sale.PrintProduct();
       
